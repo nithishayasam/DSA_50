@@ -18,7 +18,7 @@
 | 11 | Two pointers | [day11](day11) | Container with most water | - |
 | 12 | Arrays | [day12](day12) | Product of array except self | - |
 | 13 | Pointers | [day13](day13) | pointers and references | - |
-
+| 14 | Binary Search | [day14](day14) | Time and space complexity | -|
 
 
 ## How to run
