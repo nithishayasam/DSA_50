@@ -19,6 +19,7 @@
 | 12 | Arrays | [day12](day12) | Product of array except self | - |
 | 13 | Pointers | [day13](day13) | pointers and references | - |
 | 14 | Binary Search | [day14](day14) | Time and space complexity | -|
+| 15 | Binary Search | [day15](day15/) | Peak index in mountain array, single element in sorted array, search in sorted array (all O(log n)) | - |
 
 
 ## How to run
