@@ -22,7 +22,7 @@
 | 15 | Binary Search | [day15](day15/) | Peak index in mountain array, single element in sorted array, search in sorted array (all O(log n)) | - |
 | 16 | Book Allocation & Painters search problem | [day16](day16/) | Binary search implementation | - |
 | 17 | Sorting and types | [day17](day17/) | Types of sorting: Bubble sort, Selection sort Insertion sort | - |
-
+| 18 | Next permutation problem | [day18](day18) | leetcode qns| -|
 
 ## How to run
 g++ file.cpp -o file.exe
